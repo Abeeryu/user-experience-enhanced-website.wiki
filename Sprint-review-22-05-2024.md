@@ -6,7 +6,7 @@ We hebben het op sprint 11 gedaan op 22/05/2024
 
 ## De feedback die ik heb ontvangen:
 
-1. mooie en rustige website.
+1. Mooie en rustige website.
 
 2. Leeslijst en favoriete buttons als een button maken, met het gebruik van een text of een svg.
 
